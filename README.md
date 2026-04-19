@@ -1,4 +1,4 @@
-<img width="2210" height="1106" alt="image" src="https://github.com/user-attachments/assets/88538265-2f93-4279-b469-148769205755" /># 🛒 电商 RAG 智能客服系统
+# 🛒 电商 RAG 智能客服系统
 > 基于扣子 Coze 对话流 + 专属知识库搭建的企业级 AI 客服解决方案
 
 ## 📌 项目简介
@@ -6,7 +6,6 @@
 
 ### 系统整体工作流架构
 <img width="1789" height="915" alt="image" src="https://github.com/user-attachments/assets/93919d60-4110-4638-824c-831fad0a71d3" />
-
 
 ## ✨ 核心功能
 - **多意图智能分流**：自动识别用户商品、物流、售后三类提问，精准分发对应业务逻辑
@@ -20,6 +19,9 @@
 - RAG 检索增强：扣子原生向量知识库
 - 核心能力：意图规则匹配、混合检索、结果重排、查询改写
 - 部署：一键发布即可在线调用、对外提供服务
+- 
+### 专属私有业务知识库
+<img width="2438" height="1134" alt="image" src="https://github.com/user-attachments/assets/a199d063-8a55-41ce-a52b-49a19b09f9c6" />
 
 ## 📦 搭建流程
 1. 创建专属电商客服知识库，录入商品、订单、售后三类官方规则文档
@@ -35,3 +37,7 @@
 - 知识库独立可编辑，后续新增商品 / 规则一键更新维护
 - 商用体验拉满，客服回复简洁礼貌、精准合规
 - 完整工程化思维，可无缝拓展到教育、政务、服务等更多行业场景
+- 
+### 项目实际运行效果
+- <img width="953" height="1197" alt="image" src="https://github.com/user-attachments/assets/7d992258-45ec-447d-aa5a-dc05abfda61e" />
+
